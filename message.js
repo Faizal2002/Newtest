@@ -1,2 +1,2 @@
-const message = "Hello";
+const message = "Welcome Faizal";
 console.log(message);
